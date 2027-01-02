@@ -1,19 +1,17 @@
-# 1DevTool 2.0 (native) — releases
+# 1DevTool has moved to `1devtool-releases`
 
-This repository holds the downloads and update feeds for **1DevTool 2.0**, the native macOS, Windows and Linux app. The source
-code is private; nothing here builds the app.
+**Download 1DevTool here: [github.com/stoicsoft/1devtool-releases](https://github.com/stoicsoft/1devtool-releases/releases).**
+Every version for macOS, Windows and Linux is there, and it is the place to [report an issue](https://github.com/stoicsoft/1devtool-releases/issues).
 
-Each release carries:
+Website: [1devtool.com](https://1devtool.com) · [Changelog](https://1devtool.com/changelog)
+
+## Why this repository is still here
+
+Copies of 1DevTool 2.0 that are already installed look for their updates here. You don't have to do anything: your app keeps
+updating by itself.
 
 | File | What it is |
 | --- | --- |
-| `1DevTool-Native-<version>.dmg` | First install on a Mac |
-| `1DevTool-Native-<version>.zip` | The update the app downloads (signed for Sparkle) |
-| `1DevTool-Native-<version>-win-x64.zip` | Self-contained Windows x64 build |
-| `1DevTool-<version>-linux-amd64.deb` | Install on Ubuntu 24.04 or newer, x64 (the version is written with dashes: `2-0-0-alpha-10`) |
-| `1DevTool-<version>-linux.AppImage` | The same Linux app, runs without installing |
-| `*.sha256` | SHA-256 checksum for a Windows download |
-| `appcast.xml` | Sparkle's feed: every release so far |
-| `stoic-feed.json`, `stoic-feed.json.sig` | StoicSoft's signed feed, which the engine reads to decide which version each install may take |
-
-Pro needs a 1DevTool licence key; the same key works in 1DevTool 1.x and 2.0. Keys: https://store.stoicsoft.com
+| `stoic-feed.json`, `stoic-feed.json.sig` | The signed list that the app reads to find the version it may install |
+| `appcast.xml` | The same for the updater on the Mac |
+| The installers | The files those lists name. For a new installation, take them from [`1devtool-releases`](https://github.com/stoicsoft/1devtool-releases/releases) |
